@@ -1,3 +1,5 @@
+
+
 # 🐦 FastXcrape
 
 Aplikasi ini memungkinkan Anda untuk melakukan **scraping cuitan dari Twitter secara otomatis** berdasarkan kata kunci tertentu menggunakan antarmuka grafis (GUI). Hasil cuitan akan disimpan dalam file `.csv`.
@@ -57,7 +59,7 @@ python fastxcrape.py
 
 ## ✏️ Cara Modifikasi
 
-### **Ubah Lokasi Simpan File**
+### **Ubah Nama File Hasil**
 Cari bagian kode berikut di `fastxcrape.py`:
 ```bash
 base_name = "data_twitter"
